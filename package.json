@@ -1,0 +1,12 @@
+{
+  "name": "storage-vsan-resync-priority-validator",
+  "version": "1.0.0",
+  "description": "Simulated vSAN resync priority and concurrency planner (all vSAN states are simulated)",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
